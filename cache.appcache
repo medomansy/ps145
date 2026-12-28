@@ -1,13 +1,13 @@
 CACHE MANIFEST
-# rev 6
+# al-mansy-ps4-ui revision 1
 
+CACHE:
 index.html
-f.ttf
-goldhen.bin
+main.js
 rpc_worker.js
+goldhen.bin
+f.ttf
+logo_raw.png
 
 NETWORK:
 *
-
-FALLBACK:
-index.html index.html
