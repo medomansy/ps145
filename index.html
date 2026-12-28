@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المنسي لخدمات البلايستيشن | PS4 14.05</title>
+
+<style>
+*,*::before,*::after{-webkit-box-sizing:border-box;box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;width:100%;background:#090711;color:#f7f3ff;font-family:Arial,"Segoe UI",Tahoma,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:center;align-items:center;padding:18px 12px 20px;background:-webkit-radial-gradient(50% 0%,ellipse,#24163b 0%,#090711 62%);background:radial-gradient(ellipse at 50% 0%,#24163b 0%,#090711 62%)}
+.page{width:100%;max-width:760px;margin:auto}
+.topbar{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;gap:12px;margin-bottom:20px}
+.brand{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:10px;min-width:0}
+.brand-mark{width:46px;height:46px;border-radius:15px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;background:-webkit-linear-gradient(315deg,#a78bfa,#6d28d9);background:linear-gradient(135deg,#a78bfa,#6d28d9);border:1px solid rgba(196,181,253,.35);box-shadow:0 8px 28px rgba(124,58,237,.25);color:#fff;-webkit-flex-shrink:0;flex-shrink:0}
+.brand-mark svg{width:30px;height:30px}
+.brand-name{font-size:16px;font-weight:900;color:#f6d994;line-height:1.4}
+.brand-sub{font-size:9px;letter-spacing:1.8px;color:#e8bd63;direction:ltr;text-align:right;font-weight:700}
+.pill{border:1px solid rgba(232,189,99,.25);background:#171122;color:#f6d994;border-radius:99px;padding:9px 12px;font-size:11px;font-weight:700;white-space:nowrap}
+.hero{text-align:center;margin:0 auto 18px}
+.hero-title{font-size:clamp(20px,4.5vw,29px);font-weight:900;color:#f6d994;line-height:1.5}
+.stars{color:#f6d994;font-size:20px;letter-spacing:5px;text-shadow:0 0 14px rgba(232,189,99,.35);vertical-align:middle}
+.subtitle{color:#aaa0bd;font-size:13px;margin:5px 0 9px}
+.details-line{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;gap:9px;color:#f6d994;font-size:12px;font-weight:700}
+.contact-line{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:6px;white-space:nowrap;font-family:Arial,sans-serif;font-size:12px;direction:rtl}
+.contact-line .number{direction:ltr;unicode-bidi:embed}
+.contact-line svg{width:17px;height:17px;fill:#f6d994;vertical-align:middle}
+.dash{color:#e8bd63}
+#card{width:100%;max-width:620px;margin:0 auto 15px;background:-webkit-linear-gradient(315deg,rgba(34,23,51,.98),rgba(17,13,27,.99));background:linear-gradient(135deg,rgba(34,23,51,.98),rgba(17,13,27,.99));border:1px solid rgba(232,189,99,.2);border-radius:23px;box-shadow:0 22px 60px rgba(0,0,0,.45);overflow:hidden;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;min-height:390px;padding:17px}
+#brand{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;gap:10px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.08);font-size:12px;font-weight:700;color:#d9c9f4;width:100%}
+.brand-left{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:9px}
+.brand-dot{width:9px;height:9px;border-radius:50%;background:#a78bfa;box-shadow:0 0 12px #8b5cf6;-webkit-animation:pulse 2s infinite ease-in-out;animation:pulse 2s infinite ease-in-out;-webkit-flex-shrink:0;flex-shrink:0}
+#hdr-fw{color:#f6d994;font-weight:900}
+#bar{height:3px;width:100%;background:rgba(255,255,255,.07);-webkit-flex-shrink:0;flex-shrink:0}
+#bar i{display:block;height:100%;width:0;background:#e8bd63;box-shadow:0 0 10px rgba(232,189,99,.6);-webkit-transition:width .3s;transition:width .3s}
+#bar.bad i,#bar.ok i{background:#e8bd63;box-shadow:0 0 10px rgba(232,189,99,.6)}
+.stage{-webkit-flex:1;flex:1;position:relative;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;padding:12px 0 0;width:100%;min-height:230px}
+#wrap{width:100%;-webkit-flex:1;flex:1;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;min-height:0}
+#hdr-st{display:block;text-align:center;font-size:12px;font-weight:800;color:#f6d994;margin-bottom:9px;min-height:18px}
+#hdr-st.ok{color:#b9f6d0}
+#hdr-st.bad,#hdr-st.run{color:#f6d994}
+#hdr-st.fail{color:#ff8585}
+#log{display:block;width:100%;max-width:520px;text-align:center;white-space:normal;overflow-wrap:anywhere;font-family:Consolas,monospace;font-size:12px;line-height:1.6;padding:4px 8px;color:#d8cde8;min-height:24px}
+#log *{display:inline}
+#log br{display:none}
+#log.ok{color:#b9f6d0}
+#log.bad,#log.warn{color:#f6d994}
+#log.fail{color:#ff8585}
+#log.dim{color:#9b91aa}
+.spinner-box{position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px 0 0 -26px;z-index:10;pointer-events:none;background:transparent}
+.spinner{width:52px;height:52px;border-radius:50%;border:4px solid rgba(167,139,250,.2);border-top-color:#e8bd63;border-right-color:#8b5cf6;box-shadow:0 0 24px rgba(139,92,246,.2);background:transparent;-webkit-animation:spin .9s linear infinite;animation:spin .9s linear infinite}
+#msg{display:none;text-align:center;font-size:14px;font-weight:800;color:#ffb5b5;background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.25);padding:14px 18px;border-radius:13px;width:100%}
+#success{display:none;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;text-align:center;height:100%;width:100%}
+#success-check{width:68px;height:68px;margin-bottom:14px;border-radius:50%;background:-webkit-linear-gradient(315deg,#8b5cf6,#6d28d9);background:linear-gradient(135deg,#8b5cf6,#6d28d9);box-shadow:0 0 28px rgba(139,92,246,.35);display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center}
+#success-check svg{width:34px;height:34px;stroke:#fff;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#success-label{font-size:17px;font-weight:900;color:#f6d994}
+#msgs{width:100%;min-height:34px;line-height:1.6;text-align:center;font-size:13px;font-weight:700;color:#f6d994;white-space:normal;margin-top:8px}
+body.done .spinner-box,body.fail .spinner-box,body.done #wrap,body.fail #wrap{display:none!important}
+body.done .brand-dot{background:#4ade80;box-shadow:0 0 12px #4ade80}
+body.fail .brand-dot{background:#ef4444;box-shadow:0 0 12px #ef4444}
+body.done #success{display:-webkit-flex!important;display:flex!important}
+body.fail #msg{display:block!important}
+#wrap:has(#log .bad) ~ .spinner-box .spinner,#wrap:has(#log .fail) ~ .spinner-box .spinner,#wrap:has(#hdr-st.bad) ~ .spinner-box .spinner,#wrap:has(#hdr-st.fail) ~ .spinner-box .spinner{-webkit-animation:none!important;animation:none!important}
+footer,#foot{display:block;text-align:center;font-size:12px;font-weight:800;color:#f6d994;letter-spacing:.2px;background:rgba(21,16,32,.8);padding:10px 15px;border:1px solid rgba(232,189,99,.18);border-radius:16px;margin:0 auto;max-width:620px}
+#b,#btn-hen,#payload-select,#btn-log,#out{display:none!important}
+@-webkit-keyframes spin{to{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}
+@keyframes spin{to{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}
+@-webkit-keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@media(max-width:520px){body{padding:14px 10px}.topbar{margin-bottom:16px}.brand-name{font-size:13px}.brand-mark{width:41px;height:41px}.pill{font-size:9px;padding:8px}.hero-title{font-size:20px}.subtitle{font-size:11px}.details-line{gap:6px;font-size:10px}.contact-line{font-size:10px;gap:4px}.contact-line svg{width:15px;height:15px}#card{padding:13px;min-height:370px;border-radius:19px}#brand{font-size:10px}.stage{min-height:220px}#msgs{font-size:11px}footer,#foot{font-size:11px}}
+</style>
+
+</head>
+
+<body>
+<main class="page">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-label="علامة يد تحكم ألعاب">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M15.2 14.5c-3.7 0-6.2 2.8-7.4 7.1L5.2 32c-.8 3.1 2.5 5.3 4.9 3.2l5.3-4.8h17.2l5.3 4.8c2.4 2.1 5.7-.1 4.9-3.2l-2.6-10.4c-1.1-4.3-3.7-7.1-7.4-7.1H15.2Z" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/>
+          <path d="M16 21v8M12 25h8" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+          <circle cx="31" cy="23" r="1.8" fill="currentColor"/><circle cx="35" cy="27" r="1.8" fill="currentColor"/>
+        </svg>
+      </div>
+      <div><div class="brand-name">المنسي لخدمات البلايستيشن</div><div class="brand-sub">PLAYSTATION SERVICES</div></div>
+    </div>
+    <div class="pill">تعديل بلايستيشن 4 · إصدار 14.05</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-title"><span class="stars">★</span> المنسي لخدمات البلايستيشن <span class="stars">★</span></div>
+    <p class="subtitle">واجهة عربية جديدة — تصميم عصري بالموف والذهبي</p>
+    <div class="details-line">
+      <span>( صيانة - دعم - تنزيل ألعاب )</span>
+      <span class="dash">-</span>
+      <span class="contact-line">
+        <span>(</span>
+        <svg viewBox="0 0 24 24" aria-label="واتساب"><path d="M12.04 2A9.91 9.91 0 0 0 3.5 17l-1.3 4.75L7.06 20.5A10 10 0 1 0 12.04 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.8.74.75-2.73-.2-.31a8.18 8.18 0 1 1 6.73 3.62Zm4.5-6.13c-.25-.13-1.48-.73-1.71-.81-.23-.08-.4-.13-.57.13-.17.25-.65.81-.8.98-.15.17-.3.19-.55.06-.25-.13-1.06-.39-2.02-1.24-.75-.67-1.25-1.5-1.4-1.75-.15-.25-.02-.39.11-.52.11-.11.25-.3.38-.44.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.2-.49-.41-.42-.57-.43h-.49c-.17 0-.45.06-.68.32-.23.25-.89.87-.89 2.12s.91 2.46 1.04 2.63c.13.17 1.79 2.73 4.33 3.83.6.26 1.07.42 1.44.54.6.19 1.15.16 1.58.1.48-.07 1.48-.61 1.69-1.2.21-.59.21-1.1.15-1.2-.06-.11-.23-.17-.48-.3Z"/></svg>
+        <svg viewBox="0 0 24 24" aria-label="اتصال"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.56 3.57.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.19 2.45.56 3.57a1 1 0 0 1-.25 1.02l-2.19 2.2Z"/></svg>
+        <span class="number">01065670546</span>
+        <span>)</span>
+      </span>
+    </div>
+  </section>
+
+  <section id="card">
+    <div id="brand">
+      <div class="brand-left"><span class="brand-dot"></span><span>لوحة تحكم PS4</span></div>
+      <span id="hdr-fw">14.05</span>
+    </div>
+    <div id="bar"><i id="fill"></i></div>
+    <div class="stage">
+      <div id="wrap">
+        <span id="hdr-st" class="st">جاهز</span>
+        <div id="log"></div>
+      </div>
+      <div class="spinner-box"><div class="spinner"></div></div>
+      <div id="msg">يرجى إعادة تشغيل الجهاز</div>
+      <div id="success">
+        <div id="success-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+        <div id="success-label">اكتملت العملية بنجاح</div>
+      </div>
+    </div>
+    <div id="msgs">يرجى الانتظار حتى اكتمال تحميل GoldHEN</div>
+  </section>
+  <footer id="foot">تصميم وتطوير الواجهة بواسطة م. محمد المنسي</footer>
+  <div id="out"></div>
+</main>
+
+ <script src="main.js"></script>
+
+<script>
+(function () {
+  var logEl = document.getElementById("log");
+  var stEl = document.getElementById("hdr-st");
+  var barEl = document.getElementById("bar");
+  var fillEl = document.getElementById("fill");
+  var btn = document.getElementById("b");
+  var goldBtn = document.getElementById("btn-hen");
+  var origPlog = window.plog;
+
+  function setSt(text, cls) {
+    if (!stEl) return;
+    stEl.textContent = text;
+    if (text === "FAIL") cls = "fail";
+    stEl.className = "st" + (cls ? " " + cls : "");
+  }
+  function classFor(text) {
+    if (/FAIL/i.test(text)) return "fail";
+    if (/ERROR|THREW|MISMATCH|WRONG|MISSING|TIMEOUT|ABORT|NOMATCH|MISS\b|SKIP|NOWIN/i.test(text)) return "bad";
+    if (/RETRY|WARN|NO WIN/i.test(text)) return "warn";
+    if (/DONE|OK|PROVEN|READY|PASS|HIT|WIN|FOUND/i.test(text)) return "ok";
+    return "";
+  }
+  function addLine(text, forceCls) {
+    if (!logEl) return;
+    logEl.className = forceCls || classFor(text);
+    logEl.textContent = text;
+  }
+  function statusFor(tag, detail) {
+    var s = tag + " " + (detail || "");
+    if (tag === "X1408S-DONE") {
+      setSt("DONE", "ok");
+      if (barEl) barEl.className = "ok";
+      if (fillEl) fillEl.style.width = "100%";
+      if (goldBtn) goldBtn.textContent = "GOLDHEN // LOADED";
+      addLine("KEX  GoldHEN launched", "ok");
+      return;
+    }
+    if (/ERR|FAIL|ABORT|MISS|NOMATCH|THREW|MISMATCH/i.test(tag + " " + s)) {
+      var isRetry = /RETRY|NOWIN/.test(tag);
+      setSt(isRetry ? "RETRY" : "FAIL", isRetry ? "bad" : "fail");
+      if (barEl) barEl.className = "bad";
+      return;
+    }
+    if (/^X1408S-(IFRAME|FONT|FACE2|S1|HIT|WARM|FREED|STR|ACC|VT|CANDS|FOUND|PRE|CF|PTR|WIN|CHAIN|BUF|OFF|PATCH1|API|TEST|JSCELL|SLOTS|VER)/.test(tag)) {
+      setSt("KERNEL", "run");
+    } else if (/^X1408S-(WORKER|MC|SCAN|RIG|G-T|WENTER|DCE|GOLDFETCH|PIVOT|MAIN)/.test(tag)) {
+      setSt("KERNEL", "run");
+    } else if (/^X1408S-/.test(tag)) {
+      setSt("RUN", "run");
+    }
+  }
+
+  window.plog = function (tag, detail) {
+    try {
+      if (origPlog) origPlog(tag, detail);
+    } catch (e) {}
+    var text = String(tag || "") + (detail === undefined || detail === null || detail === "" ? "" : "  " + String(detail));
+    addLine(text);
+    try { statusFor(String(tag || ""), detail); } catch (e) {}
+  };
+
+  try {
+    window.__kexAttempt = (parseInt(sessionStorage.getItem("x1408s_try") || "0", 10) || 0) + 1;
+  } catch (e) { window.__kexAttempt = 1; }
+
+  var m = /PlayStation/.test(navigator.userAgent || "");
+  setSt("READY", "");
+  addLine("KEX  app " + (m ? "PS4 browser" : "browser") + "  //  attempt " + window.__kexAttempt, "dim");
+
+  if (btn) {
+    btn.addEventListener("click", function () {
+      setSt("RUN", "run");
+      addLine("KEX  ROOT pressed - wait, do not close or reload", "warn");
+    });
+  }
+  window.addEventListener("error", function (e) {
+    addLine("JS-ERR  " + (e && e.message ? e.message : "error"), "bad");
+  });
+})();
+</script>
+
+</body>
+</html>
